@@ -100,6 +100,7 @@
 
   function stopAnalytics() {
     window["ga-disable-" + GA_ID] = true;
+
     deleteAnalyticsCookies();
 
     if (analyticsStarted) {
@@ -107,9 +108,12 @@
     }
   }
 
+  // KÜPSISTE AKNA KUJUNDUS
+
   const style = document.createElement("style");
 
   style.textContent = `
+
     #moorits-cookie-banner[hidden] {
       display: none !important;
     }
@@ -200,6 +204,7 @@
     #moorits-cookie-banner details a {
       color: #54202b;
       text-decoration: underline;
+      text-underline-offset: 3px;
     }
 
     #moorits-cookie-settings {
@@ -234,6 +239,7 @@
     }
 
     @media (max-width: 600px) {
+
       #moorits-cookie-banner {
         bottom: 12px;
         left: 12px;
@@ -243,17 +249,26 @@
         max-height: calc(100vh - 24px);
         padding: 22px;
       }
+
     }
+
   `;
 
   document.head.appendChild(style);
 
+  // KÜPSISTE AKNA SISU
+
   const banner = document.createElement("section");
 
   banner.id = "moorits-cookie-banner";
-  banner.setAttribute("aria-label", "Küpsiste seaded");
+
+  banner.setAttribute(
+    "aria-label",
+    "Küpsiste seaded"
+  );
 
   banner.innerHTML = `
+
     <h2>Sinu privaatsus.</h2>
 
     <p>
@@ -265,6 +280,7 @@
     </p>
 
     <div class="cookie-actions">
+
       <button id="moorits-accept" type="button">
         NÕUSTUN KÕIGIGA
       </button>
@@ -272,9 +288,11 @@
       <button id="moorits-reject" type="button">
         AINULT VAJALIKUD
       </button>
+
     </div>
 
     <details>
+
       <summary>Lisateave küpsiste kohta</summary>
 
       <p>
@@ -294,6 +312,14 @@
 
       <p>
         <a
+          href="/privaatsus/"
+        >
+          Privaatsustingimused ja küpsised
+        </a>
+      </p>
+
+      <p>
+        <a
           href="https://policies.google.com/privacy?hl=et"
           target="_blank"
           rel="noopener noreferrer"
@@ -301,11 +327,16 @@
           Google'i privaatsuseeskirjad
         </a>
       </p>
+
     </details>
+
   `;
 
   banner.hidden = true;
+
   document.body.appendChild(banner);
+
+  // KÜPSISTE SEADED
 
   const settings = document.createElement("button");
 
@@ -318,15 +349,42 @@
     "moorits-cookie-banner"
   );
 
-  const footerLinks = document.querySelector("footer > div");
+  // PRIVAATSUSTINGIMUSTE LINK JALUSES
+
+  const footerLinks =
+    document.querySelector("footer > div");
 
   if (footerLinks) {
+
     footerLinks.classList.add("cookie-footer-links");
+
+    if (!footerLinks.querySelector(
+      'a[href="/privaatsus/"]'
+    )) {
+
+      const privacyLink =
+        document.createElement("a");
+
+      privacyLink.href = "/privaatsus/";
+
+      privacyLink.textContent =
+        "PRIVAATSUSTINGIMUSED";
+
+      footerLinks.appendChild(privacyLink);
+
+    }
+
     footerLinks.appendChild(settings);
+
   } else {
+
     settings.classList.add("cookie-floating");
+
     document.body.appendChild(settings);
+
   }
+
+  // NUPUD
 
   const acceptButton =
     document.getElementById("moorits-accept");
@@ -335,61 +393,114 @@
     document.getElementById("moorits-reject");
 
   function showBanner() {
+
     banner.hidden = false;
-    settings.setAttribute("aria-expanded", "true");
+
+    settings.setAttribute(
+      "aria-expanded",
+      "true"
+    );
+
   }
 
   function hideBanner() {
+
     banner.hidden = true;
-    settings.setAttribute("aria-expanded", "false");
+
+    settings.setAttribute(
+      "aria-expanded",
+      "false"
+    );
+
   }
 
   acceptButton.addEventListener("click", () => {
+
     saveConsent("accepted");
+
     startAnalytics();
+
     hideBanner();
-    settings.focus({ preventScroll: true });
+
+    settings.focus({
+      preventScroll: true
+    });
+
   });
 
   rejectButton.addEventListener("click", () => {
+
     saveConsent("rejected");
+
     hideBanner();
+
     stopAnalytics();
-    settings.focus({ preventScroll: true });
+
+    settings.focus({
+      preventScroll: true
+    });
+
   });
 
   settings.addEventListener("click", () => {
+
     if (banner.hidden) {
+
       showBanner();
-      acceptButton.focus({ preventScroll: true });
+
+      acceptButton.focus({
+        preventScroll: true
+      });
+
     } else {
+
       hideBanner();
+
     }
+
   });
 
+  // KÜPSISTE NÕUSOLEKU KONTROLL
+
   function applyConsent() {
+
     const consent = getConsent();
 
     if (consent === "accepted") {
+
       startAnalytics();
+
       hideBanner();
+
     } else if (consent === "rejected") {
+
       hideBanner();
+
       stopAnalytics();
+
     } else {
+
       showBanner();
+
       stopAnalytics();
+
     }
+
   }
 
   window.addEventListener("storage", (event) => {
+
     if (
       event.key === STORAGE_KEY ||
       event.key === null
     ) {
+
       applyConsent();
+
     }
+
   });
 
   applyConsent();
+
 })();
