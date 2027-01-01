@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="et">
+
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Privaatsustingimused ja küpsised | MOORITS.</title>
+
+  <meta name="description" content="MOORITS. privaatsustingimused, isikuandmete töötlemise põhimõtted ja küpsiste kasutamine.">
+
+  <link rel="canonical" href="https://moorits.com/privaatsus/">
+
+  <link rel="stylesheet" href="/css/style.css">
+
+  <style>
+
+    .privacy-page {
+      background: var(--cream);
+      color: var(--ink);
+    }
+
+    .privacy-hero {
+      padding: 100px var(--page) 65px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .privacy-hero h1 {
+      font-size: clamp(38px, 6vw, 85px);
+      line-height: 1.05;
+      font-weight: 700;
+      letter-spacing: -0.055em;
+      margin: 24px 0;
+      overflow-wrap: anywhere;
+    }
+
+    .privacy-hero h1 span {
+      color: var(--wine);
+    }
+
+    .privacy-intro {
+      max-width: 650px;
+      font-size: 14px;
+      line-height: 1.8;
+      color: var(--muted);
+    }
+
+    .privacy-date {
+      margin-top: 20px;
+      font-size: 10px;
+      color: var(--muted);
+      letter-spacing: 0.06em;
+    }
+
+    .privacy-content {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 70px var(--page) 100px;
+    }
+
+    .privacy-section {
+      padding: 30px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .privacy-section h2 {
+      font-size: clamp(20px, 2.5vw, 28px);
+      font-weight: 600;
+      letter-spacing: -0.035em;
+      margin-bottom: 18px;
+      line-height: 1.3;
+    }
+
+    .privacy-section p,
+    .privacy-section li {
+      font-size: 13px;
+      line-height: 1.9;
+      color: var(--muted);
+    }
+
+    .privacy-section p {
+      margin: 0 0 14px;
+    }
+
+    .privacy-section ul {
+      padding-left: 20px;
+      margin: 15px 0;
+    }
+
+    .privacy-section li {
+      margin-bottom: 6px;
+    }
+
+    .privacy-section strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    .privacy-section a {
+      color: var(--wine);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      overflow-wrap: anywhere;
+    }
+
+    .privacy-contact {
+      background: var(--beige-light);
+      padding: 30px;
+      margin-top: 45px;
+    }
+
+    .privacy-contact h2 {
+      font-size: 25px;
+      font-weight: 600;
+      margin-bottom: 15px;
+    }
+
+    .privacy-contact p {
+      font-size: 13px;
+      line-height: 1.8;
+    }
+
+    .privacy-contact a {
+      color: var(--wine);
+      overflow-wrap: anywhere;
+    }
+
+    @media (max-width: 760px) {
+
+      .privacy-hero {
+        padding: 65px var(--page) 40px;
+      }
+
+      .privacy-content {
+        padding: 25px var(--page) 65px;
+      }
+
+      .privacy-section {
+        padding: 25px 0;
+      }
+
+      .privacy-contact {
+        padding: 22px;
+      }
+
+    }
+
+  </style>
+
+  <script defer src="/js/cookies.js"></script>
+
+</head>
+
+<body>
+
+  <!-- HEADER -->
+
+  <header class="header">
+
+    <a href="/" class="logo">
+      MOORITS.
+    </a>
+
+    <nav class="desktop-nav">
+
+      <a href="/">AVALEHT</a>
+
+      <div class="nav-dropdown">
+
+        <button class="nav-dropdown-trigger" type="button">
+          PERSONAALSTILISTIKA
+        </button>
+
+        <div class="nav-dropdown-menu">
+          <a href="/meestele/">MEESTELE</a>
+          <a href="/naistele/">NAISTELE</a>
+        </div>
+
+      </div>
+
+      <a href="/brandidele/">BRÄNDIDELE</a>
+      <a href="/portfoolio/">PORTFOOLIO</a>
+      <a href="/stilist-taskus/">TASKUSTILIST</a>
+
+    </nav>
+
+    <button class="menu-button" id="menuButton" type="button">
+      MENÜÜ
+    </button>
+
+  </header>
+
+  <!-- MOBILE MENU -->
+
+  <nav class="mobile-nav" id="mobileNav">
+
+    <button class="mobile-close" id="mobileClose" type="button">
+      SULGE
+    </button>
+
+    <div class="mobile-links">
+
+      <a href="/">Avaleht</a>
+
+      <span class="mobile-nav-label">
+        PERSONAALSTILISTIKA
+      </span>
+
+      <a href="/meestele/">Meestele</a>
+      <a href="/naistele/">Naistele</a>
+      <a href="/brandidele/">Brändidele</a>
+      <a href="/portfoolio/">Portfoolio</a>
+      <a href="/stilist-taskus/">Taskustilist</a>
+      <a href="/#kontakt">Kontakt</a>
+
+    </div>
+
+  </nav>
+
+  <main class="privacy-page">
+
+    <!-- HERO -->
+
+    <section class="privacy-hero">
+
+      <p class="label">
+        MOORITS.
+      </p>
+
+      <h1>
+        Privaatsus<span>.</span>
+      </h1>
+
+      <p class="privacy-intro">
+        Siit leiad teabe selle kohta, kuidas sinu
+        isikuandmeid kogutakse, kasutatakse ja
+        säilitatakse ning millised on sinu õigused.
+      </p>
+
+      <p class="privacy-date">
+        VIIMATI UUENDATUD: 01.01.2027
+      </p>
+
+    </section>
+
+    <!-- PRIVACY CONTENT -->
+
+    <div class="privacy-content">
+
+      <section class="privacy-section">
+
+        <h2>1. Vastutav andmetöötleja</h2>
+
+        <p>
+          Veebilehe moorits.com ja MOORITS.
+          stilistikateenustega seotud isikuandmete
+          vastutav töötleja on Kertu Moorits.
+        </p>
+
+        <p>
+          <strong>E-post:</strong>
+          <a href="mailto:kertu.moorits@gmail.com">
+            kertu.moorits@gmail.com
+          </a>
+        </p>
+
+      </section>
+
+      <section class="privacy-section">
+
+        <h2>2. Milliseid andmeid kogun?</h2>
+
+        <p>
+          Sõltuvalt päringust ja valitud teenusest
+          võin töödelda järgmisi andmeid:
+        </p>
+
+        <ul>
+          <li>Nimi ja kontaktandmed.</li>
+          <li>Teenusega seotud päringud ja kirjavahetus.</li>
+          <li>Kohtumise asukoht ja broneeringu andmed.</li>
+          <li>Stiilieelistused ja riietumisharjumused.</li>
+          <li>Elustiili ja tööga seotud informatsioon.</li>
+          <li>Rõivasuurused ja kehamõõdud.</li>
+          <li>Kliendi saadetud fotod.</li>
+          <li>Maksete ja teenuse osutamisega seotud andmed.</li>
+          <li>Nõusolekul kogutud veebilehe kasutusstatistika.</li>
+        </ul>
+
+        <p>
+          Kogun võimalikult vähe isikuandmeid
+          ning lähtun konkreetse teenuse vajadustest.
+        </p>
+
+      </section>
+
+      <section class="privacy-section">
+
+        <h2>3. Andmete kasutamise eesmärk ja alus</h2>
+
+        <p>
+          Kasutan isikuandmeid päringutele vastamiseks,
+          hinnapakkumiste koostamiseks, kohtumiste
+          korraldamiseks ning stilistikateenuse
+          ettevalmistamiseks ja osutamiseks.
+          Töötlemise aluseks on lepingu täitmine või
+          kliendi soovil tehtavad lepingueelsed toimingud.
+        </p>
+
+        <p>
+          Seadusest tulenevate kohustuste täitmiseks
+          töötlen vajalikke makse- ja tehinguandmeid.
+        </p>
+
+        <p>
+          Veebilehe turvalisuse tagamiseks ning
+          võimalike õigusnõuete lahendamiseks
+          võib töötlemise aluseks olla õigustatud huvi.
+        </p>
+
+        <p>
+          Analüütikaküpsiste kasutamise ja kliendifotode
+          avaldamise aluseks on eraldi antud nõusolek.
+        </p>
+
+        <p>
+          Teenuse jaoks vajalike andmete esitamata
+          jätmisel ei pruugi olla võimalik teenust
+          soovitud kujul ette valmistada või osutada.
+        </p>
+
+      </section>
+
+      <section class="privacy-section">
+
+        <h2>4. Kliendi eelküsimustik ja fotod</h2>
+
+        <p>
+          Personaalstilistika teenuse ettevalmistamiseks
+          kasutan eelküsimustikku, mis aitab mõista
+          kliendi igapäevaelu, garderoobi, stiilieelistusi
+          ning soovitud tulemust.
+        </p>
+
+        <p>
+          Kliendi saadetud fotosid kasutan
+          stilistikaalastel eesmärkidel, sealhulgas
+          esialgseks värvianalüüsiks, kehaproportsioonide
+          hindamiseks ning sobivate rõivalõigete ja
+          stiilisoovituste ettevalmistamiseks.
+        </p>
+
+        <p>
+          Fotosid ei avaldata veebilehel, sotsiaalmeedias,
+          portfoolios ega reklaammaterjalides ilma
+          kliendi eraldi nõusolekuta.
+        </p>
+
+        <p>
+          Tuvastatavate kliendifotode edastamine
+          tehisintellekti teenustesse eeldab kliendi
+          eraldi nõusolekut ning sobivate
+          andmekaitsetingimuste olemasolu.
+        </p>
+
+        <p>
+          Kui klient ei soovi fotosid enne kohtumist
+          edastada, saab eelanalüüsi asemel kokku
+          leppida nende teemade käsitlemise kohtumisel.
+        </p>
+
+        <p>
+          Stilistikasoovitused ei põhine üksnes
+          automatiseeritud otsustamisel, vaid
+          stilisti professionaalsel hinnangul.
+        </p>
+
+      </section>
+
+      <section class="privacy-section">
+
+        <h2>5. Andmete säilitamine</h2>
+
+        <p>
+          Isikuandmeid säilitatakse ainult nii kaua,
+          kui see on vajalik nende kogumise eesmärgi
+          täitmiseks või seadusest tulenevate
+          kohustuste järgimiseks.
+        </p>
+
+        <ul>
+
+          <li>
+            Teenuseni mitte jõudnud päringuid
+            säilitatakse kuni 6 kuud pärast
+            viimast suhtlust.
+          </li>
+
+          <li>
+            Kliendifotosid säilitatakse kuni
+            90 päeva pärast teenuse lõpetamist.
+          </li>
+
+          <li>
+            Stiiliküsimustiku vastuseid ja
+            teenusega seotud stiilisoovitusi
+            säilitatakse kuni 12 kuud pärast
+            teenuse lõpetamist.
+          </li>
+
+          <li>
+            Tehingudokumente säilitatakse
+            seaduses nõutud tähtaja jooksul.
+          </li>
+
+          <li>
+            Pikem säilitamine võib olla vajalik
+            seadusest tuleneva kohustuse täitmiseks
+            või õigusnõude lahendamiseks.
+          </li>
+
+        </ul>
+
+        <p>
+          Pärast säilitustähtaja lõppu kustutatakse
+          andmed aktiivsest kasutusest.
+          Teenusepakkujate varukoopiates võivad
+          andmed säilida nende kustutamistsükli lõpuni.
+        </p>
+
+      </section>
+
+      <section class="privacy-section">
+
+        <h2>6. Teenusepakkujad ja andmete edastamine</h2>
+
+        <p>
+          Veebilehe toimimiseks ja teenuste osutamiseks
+          kasutan järgmisi väliseid teenusepakkujaid:
+        </p>
+
+        <ul>
+
+          <li>
+            <strong>Formspree</strong> –
+            kontaktivormi kaudu saadetud
+            päringute edastamine.
+            <a href="https://formspree.io/security/"
+               target="_blank"
+               rel="noopener noreferrer">
+              Andmekaitseinfo
+            </a>.
+          </li>
+
+          <li>
+            <strong>Tally</strong> –
+            kliendi eelküsimustiku vastuste
+            ja fotode kogumine.
+            <a href="https://tally.so/help/gdpr"
+               target="_blank"
+               rel="noopener noreferrer">
+              Andmekaitseinfo
+            </a>.
+          </li>
+
+          <li>
+            <strong>Google Gmail</strong> –
+            kliendisuhtlus ja kirjavahetus.
+          </li>
+
+          <li>
+            <strong>Google Analytics</strong> –
+            veebilehe külastusstatistika.
+          </li>
+
+          <li>
+            <strong>Google Fonts</strong> –
+            veebilehel kasutatavate fontide laadimine.
+            Fondipäringuga kaasneb tehniliste
+            ühendusandmete, sealhulgas IP-aadressi,
+            edastamine Google'ile.
+            <a href="https://policies.google.com/privacy?hl=et"
+               target="_blank"
+               rel="noopener noreferrer">
+              Google'i privaatsuseeskirjad
+            </a>.
+          </li>
+
+          <li>
+            <strong>GitHub Pages</strong> –
+            veebilehe majutamine.
+            GitHub võib turvalisuse eesmärgil
+            salvestada külastaja IP-aadressi.
+            <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
+               target="_blank"
+               rel="noopener noreferrer">
+              Privaatsustingimused
+            </a>.
+          </li>
+
+        </ul>
+
+        <p>
+          Teenusepakkujate kasutamisega võib kaasneda
+          andmete töötlemine väljaspool Euroopa
+          Majanduspiirkonda, sealhulgas Ameerika
+          Ühendriikides.
+        </p>
+
+        <p>
+          Formspree kirjeldab andmete edastamise
+          kaitsemeetmena Euroopa Komisjoni
+          standardseid andmekaitseklausleid.
+          Google ja GitHub kasutavad sõltuvalt
+          edastamisest muu hulgas asjakohaseid
+          piisavusotsuseid või standardseid
+          andmekaitseklausleid.
+        </p>
+
+        <p>
+          Lisateavet kaitsemeetmete kohta saab
+          teenusepakkujate andmekaitsetingimustest
+          või esitades mulle vastava päringu.
+        </p>
+
+        <p>
+          Kliendi isikuandmeid ei müüda ega
+          edastata kõrvalistele isikutele
+          turunduseesmärkidel.
+        </p>
+
+      </section>
+
+      <section class="privacy-section">
+
+        <h2>7. Küpsised ja veebilehe analüütika</h2>
+
+        <p>
+          Veebileht kasutab brauserisse salvestatavaid
+          eelistusi ning külastaja nõusolekul
+          analüütikaküpsiseid.
+        </p>
+
+        <p>
+          <strong>Vajalikud salvestused</strong>
+        </p>
+
+        <p>
+          Küpsiste eelistus salvestatakse brauserisse
+          nimega moorits_cookie_consent kuni 180 päevaks.
+          See aitab sinu valikut meeles pidada
+          järgmistel külastustel.
+        </p>
+
+        <p>
+          <strong>Analüütikaküpsised</strong>
+        </p>
+
+        <p>
+          Google Analytics aitab mõista, milliseid
+          lehti külastatakse, kuidas veebilehte
+          kasutatakse ja millistest kanalitest
+          külastajad saabuvad.
+        </p>
+
+        <p>
+          Google Analytics võib koguda teavet
+          külastatud lehtede, külastuse kestuse,
+          seadme, brauseri, ligikaudse asukoha
+          ning külastuse allika kohta.
+        </p>
+
+        <p>
+          Kasutatavate analüütikaküpsiste
+          (_ga ja _ga_*) kehtivus on 180 päeva.
+          Google Analyticsi kasutaja- ja
+          sündmusepõhiste andmete säilitusaeg
+          sõltub Analyticsi seadistusest
+          ning on kuni 14 kuud.
+          Koondstatistika võib säilida kauem.
+        </p>
+
+        <p>
+          Analüütikaküpsised käivitatakse ainult
+          pärast külastaja nõusolekut.
+          Nõusoleku puudumine ei takista
+          veebilehe kasutamist.
+        </p>
+
+        <p>
+          Oma eelistusi saad igal ajal muuta
+          veebilehe jaluses oleva lingi
+          <strong>KÜPSISTE SEADED</strong> kaudu.
+        </p>
+
+        <p>
+          Nõusoleku tagasivõtmine ei mõjuta
+          enne tagasivõtmist toimunud
+          õiguspärase töötlemise kehtivust.
+        </p>
+
+      </section>
+
+      <section class="privacy-section">
+
+        <h2>8. Andmete kaitse</h2>
+
+        <p>
+          Isikuandmeid käsitlen konfidentsiaalselt
+          ning rakendan mõistlikke tehnilisi ja
+          korralduslikke meetmeid, et kaitsta
+          neid loata juurdepääsu, avaldamise,
+          muutmise ja kaotsimineku eest.
+        </p>
+
+        <p>
+          Andmetele võimaldatakse juurdepääsu
+          ulatuses, mis on vajalik konkreetse
+          teenuse osutamiseks või seadusest
+          tulenevate kohustuste täitmiseks.
+        </p>
+
+      </section>
+
+      <section class="privacy-section">
+
+        <h2>9. Sinu õigused</h2>
+
+        <p>
+          Isikuandmete töötlemisega seoses on sul
+          õigus seaduses sätestatud tingimustel:
+        </p>
+
+        <ul>
+
+          <li>Tutvuda enda kohta kogutud andmetega.</li>
+
+          <li>Nõuda ebaõigete andmete parandamist.</li>
+
+          <li>Taotleda andmete kustutamist.</li>
+
+          <li>Taotleda andmete töötlemise piiramist.</li>
+
+          <li>Esitada töötlemisele vastuväiteid.</li>
+
+          <li>Kasutada andmete ülekandmise õigust.</li>
+
+          <li>Võtta tagasi varem antud nõusolek.</li>
+
+        </ul>
+
+        <p>
+          Oma õiguste kasutamiseks kirjuta aadressil
+          <a href="mailto:kertu.moorits@gmail.com">
+            kertu.moorits@gmail.com
+          </a>.
+        </p>
+
+        <p>
+          Samuti on sul õigus esitada kaebus
+          Andmekaitse Inspektsioonile:
+          <a href="https://www.aki.ee/"
+             target="_blank"
+             rel="noopener noreferrer">
+            www.aki.ee
+          </a>.
+        </p>
+
+      </section>
+
+      <section class="privacy-section">
+
+        <h2>10. Privaatsustingimuste muutmine</h2>
+
+        <p>
+          Privaatsustingimusi võidakse uuendada
+          vastavalt veebilehe, teenuste,
+          andmetöötluse või õigusaktide muutumisele.
+          Kehtiv versioon on alati kättesaadav
+          sellel veebilehel.
+        </p>
+
+      </section>
+
+      <!-- CONTACT -->
+
+      <div class="privacy-contact">
+
+        <h2>Kontakt.</h2>
+
+        <p>
+          Kui sul on küsimusi enda isikuandmete
+          töötlemise või privaatsustingimuste kohta,
+          võta minuga ühendust.
+        </p>
+
+        <p>
+          <strong>Kertu Moorits</strong>
+        </p>
+
+        <p>
+
+          <a href="mailto:kertu.moorits@gmail.com">
+            kertu.moorits@gmail.com
+          </a>
+
+        </p>
+
+      </div>
+
+    </div>
+
+  </main>
+
+  <!-- FOOTER -->
+
+  <footer>
+
+    <span>
+      MOORITS.
+    </span>
+
+    <div>
+
+      <a href="https://www.instagram.com/mooritzmoments"
+         target="_blank"
+         rel="noopener noreferrer">
+        INSTAGRAM
+      </a>
+
+      <a href="/#kontakt">
+        KONTAKT
+      </a>
+
+      <a href="/privaatsus/">
+        PRIVAATSUSTINGIMUSED
+      </a>
+
+    </div>
+
+    <span>
+      © 2027 | Kertu Moorits – stilist
+    </span>
+
+  </footer>
+
+  <script src="/js/main.js"></script>
+
+</body>
+</html>
